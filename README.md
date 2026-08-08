@@ -1,5 +1,9 @@
-<img width="506" height="718" alt="Screenshot 2026-08-08 232141" src="https://github.com/user-attachments/assets/8d864ed8-71e4-43b7-873e-f620d9d78b80" />
+
+
 # Adaptive Rotation-Based Outlier Detection
+
+
+<img width="506" height="718" alt="Screenshot 2026-08-08 232141" src="https://github.com/user-attachments/assets/8d864ed8-71e4-43b7-873e-f620d9d78b80" />
 
 An adaptive outlier detection approach for high-dimensional multivariate data that reduces the computational cost of Rotation-Based Outlier Detection (ROD) using **Isolation Forest and SHAP-based feature selection**.
 
